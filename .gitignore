@@ -1,0 +1,57 @@
+# ---- Arduino / ESP32 build artifacts ----
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.d
+*.o
+*.a
+*.so
+*.exe
+*.out
+
+# ---- Arduino IDE ----
+*.ino.bak
+*.ino.orig
+*.tmp
+*.swp
+*~
+.arduino15/
+libraries/
+
+# ---- PlatformIO ----
+.pio/
+.pioenvs/
+.piolibdeps/
+.lib/
+platformio.ini.local
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE / editor ----
+.idea/
+*.iml
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# ---- Secrets ----
+secrets.h
+config.h
+wifi_credentials.h
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Captured data ----
+*.csv
+*.pcap
+*.pcapng
+captures/
+dumps/
